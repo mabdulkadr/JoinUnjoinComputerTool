@@ -15,14 +15,14 @@
       - Show live PC info (Name, IP, Domain, DC Status, Entra ID, SCCM, Co-Management)
       - Message Center: color-coded log (INFO/SUCCESS/WARNING/ERROR), Copy All, Clear
 
-.PARAMETER DefaultDomainController
-    FQDN of the Domain Controller used for AD operations.
+.TAGS
+    ActiveDirectory, WPF GUI, Join/Unjoin, Domain Join
 
-.PARAMETER DefaultDomainName
-    FQDN of the domain used for joins and disjoins.
+.PLATFORM
+    Windows
 
-.PARAMETER DefaultSearchBase
-    Default OU Distinguished Name used as the join target.
+.PERMISSIONS
+    Domain join/unjoin rights and permissions to delete disabled AD computer objects
 
 .AUTHOR
     Mohammad Abdelkader Omar
@@ -38,15 +38,27 @@
 .LASTUPDATE
     2026-09-16
 
+.PARAMETER DefaultDomainController
+    FQDN of the Domain Controller used for AD operations.
+
+.PARAMETER DefaultDomainName
+    FQDN of the domain used for joins and disjoins.
+
+.PARAMETER DefaultSearchBase
+    Default OU Distinguished Name used as the join target.
+
+.EXAMPLE
+    .\JoinUnjoinComputerTool-v2.ps1
+    Launches the tool with the default domain settings.
+
 .NOTES
     Requires: PowerShell 5.1 with WPF (PresentationFramework) and the
     System.DirectoryServices.AccountManagement assembly.
 
     GUI only: no exit code contract.
-
-.TAGS
-    ActiveDirectory, WPF GUI, Join/Unjoin, Domain Join
 #>
+
+#Requires -Version 5.1
 
 [CmdletBinding()]
 param(

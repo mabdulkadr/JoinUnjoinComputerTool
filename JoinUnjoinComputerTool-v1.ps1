@@ -16,14 +16,14 @@
       - Enroll the computer into Intune as a personal device
       - Color-coded WPF status indicators and real-time updates
 
-.PARAMETER DefaultDomainController
-    Default domain controller to query Active Directory.
+.TAGS
+    ActiveDirectory, WPF GUI, Entra ID, Intune, SCCM, Domain Join
 
-.PARAMETER DefaultDomainName
-    Default domain name used for domain joins.
+.PLATFORM
+    Windows
 
-.PARAMETER DefaultSearchBase
-    Default Active Directory Organizational Unit (OU) path for joins.
+.PERMISSIONS
+    Administrative privileges to modify domain memberships and delete AD computer accounts
 
 .AUTHOR
     Mohammad Abdelkader Omar
@@ -40,6 +40,15 @@
 
 .LASTUPDATE
     2026-09-16
+
+.PARAMETER DefaultDomainController
+    Default domain controller to query Active Directory.
+
+.PARAMETER DefaultDomainName
+    Default domain name used for domain joins.
+
+.PARAMETER DefaultSearchBase
+    Default Active Directory Organizational Unit (OU) path for joins.
 
 .EXAMPLE
     .\JoinUnjoinComputerTool-v1.ps1
@@ -66,10 +75,9 @@
       - Prompt-Credentials         Prompts for AD credentials when necessary.
       - Prompt-Restart             Prompts and initiates a system restart if required.
       - Show-WPFMessage            Formatted WPF message dialogs.
-
-.TAGS
-    ActiveDirectory, WPF GUI, Entra ID, Intune, SCCM, Domain Join
 #>
+
+#Requires -Version 5.1
 
 ###############################################################################
 # PARAMETERS

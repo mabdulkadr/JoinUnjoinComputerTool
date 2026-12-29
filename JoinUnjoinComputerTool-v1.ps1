@@ -1104,11 +1104,11 @@ Function Show-MainGUI {
             <!-- Third Section -->
             <Border BorderBrush="#D3D3D3" BorderThickness="0.5"  Padding="10"  Margin="0,5,0,5">
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-                    <Button x:Name="JoinButton" Content="➕ Join to Domain + OU" Width="200" Height="40" Background="#32CD32" Foreground="White"
+                    <Button x:Name="JoinButton" Content=" Join to Domain + OU" Width="200" Height="40" Background="#32CD32" Foreground="White"
                             FontSize="14" FontWeight="Bold" Margin="10"/>
-                    <Button x:Name="DisjoinButton" Content="🔌 Disjoin from Domain" Width="200" Height="40" Background="#FFA500" Foreground="White"
+                    <Button x:Name="DisjoinButton" Content=" Disjoin from Domain" Width="200" Height="40" Background="#FFA500" Foreground="White"
                             FontSize="14" FontWeight="Bold" Margin="10"/>
-                    <Button x:Name="DeleteButton" Content="🗑️ Delete from AD" Width="200" Height="40" Background="#FF6347" Foreground="White"
+                    <Button x:Name="DeleteButton" Content=" Delete from AD" Width="200" Height="40" Background="#FF6347" Foreground="White"
                             FontSize="14" FontWeight="Bold" Margin="10"/>
                 </StackPanel>
             </Border>
@@ -1116,11 +1116,11 @@ Function Show-MainGUI {
             <!-- Fourth Section -->
             <Border BorderBrush="#D3D3D3" BorderThickness="0.5"  Padding="10"  Margin="0,5,0,5">
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-                    <Button x:Name="JoinEntraIDButton" Content="🔹 Join to Entra ID" Width="200" Height="40" Background="#0078D7" Foreground="White"
+                    <Button x:Name="JoinEntraIDButton" Content=" Join to Entra ID" Width="200" Height="40" Background="#0078D7" Foreground="White"
                             FontSize="14" FontWeight="Bold" Margin="10"/>
-                    <Button x:Name="DisjoinEntraIDButton" Content="🔻 Disjoin from Entra ID" Width="200" Height="40" Background="#DC3545" Foreground="White"
+                    <Button x:Name="DisjoinEntraIDButton" Content=" Disjoin from Entra ID" Width="200" Height="40" Background="#DC3545" Foreground="White"
                             FontSize="14" FontWeight="Bold" Margin="10"/>
-                    <Button x:Name="JoinIntunePersonalButton" Content="📲 Join Intune (Personal)" Width="200" Height="40" Background="#0078D7" Foreground="White"
+                    <Button x:Name="JoinIntunePersonalButton" Content=" Join Intune (Personal)" Width="200" Height="40" Background="#0078D7" Foreground="White"
                             FontSize="14" FontWeight="Bold" Margin="10"/>
                 </StackPanel>
             </Border>
